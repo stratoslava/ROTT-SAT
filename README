@@ -1,0 +1,13 @@
+This is Rise of the Triad, an amazing first person shooter from the nineties, now running on your Sega Saturn! 
+This was done by Claude with my indications, testing and information gathering to improve it to the point to be, quite frankly, an amazing port.
+It uses the Powerslave engine.
+
+You will need a 4mb cart for it, because of the size of some levels and overall data, including textures, etc.
+
+I converted all the music, with its sheets and sound banks from the GRAVIS ULTRASOUND version to run natively on Saturn's Yamaha chip, and it sounds great (MUCH better than the FM synthesis I had to deal with back in the day)
+
+This game runs mostly at 60fps, and those places where it doesn't it's just a temporal thing and in extreme cases (like the level "Vomitorium", which you really don't even need to play)
+Fun thing: the level "This causes and error" on PC would crash and send you straight to DOS with a crash error; here it sends you to Saturn' memory manager; yet another level you really don't need to "play"
+Here you can even enter PC's cheatcodes with some button combinations, which I shall include in other txt.
+
+Have fun!
